@@ -54,7 +54,7 @@ if ans.lower() == "yes":
 
     print(a)
     print("Question 5- How to add multi line comment in python ")
-    give_options("''' ''''", "/*", "#")
+    give_options("''' '''", "/*", "#")
     ans = input("")
     if ans.lower() == correct_ans[4]:
         score=score+1
@@ -62,7 +62,7 @@ if ans.lower() == "yes":
     else:
         print("Incorrect")
 
-print('Congo, you got:',score,'points :)')
+print('Congo, you got:',score,'out of',total_questions,'points :)')
 
 print('Do you want to play quiz of JavaScript also?(yes/no)')
 
@@ -79,11 +79,11 @@ correct_ans1 =["iii", "i", "ii", "iii"]
 
 if ans.lower() == "yes":
     print(a)
-    print("Question 1- Who made Java? ")
+    print("Question 1- Who made JavaScript? ")
     give_options1("Douglas Crockford", "Guido van Rossum", "Brendan Eich")
     ans=input("")
     if ans.lower() == correct_ans1[0]:
-        score1=score+1
+        score1=score1+1
         print("Correct")
     else:
         print("Incorrect")
@@ -92,7 +92,7 @@ if ans.lower() == "yes":
     give_options1("1995", "1999", "2000")
     ans = input("")
     if ans.lower() == correct_ans1[1]:
-        score1=score+1
+        score1=score1+1
         print("Correct")
     else:
         print("Incorrect")
@@ -101,7 +101,7 @@ if ans.lower() == "yes":
     give_options1("Java Stop", "Java Script", "Java Screen")
     ans = input("")
     if ans.lower() == correct_ans1[2]:
-        score1=score+1
+        score1=score1+1
         print("Correct")
     else:
         print("Incorrect")
@@ -110,11 +110,11 @@ if ans.lower() == "yes":
     give_options1("///", "&&", "//")
     ans = input("")
     if ans.lower() == correct_ans1[3]:
-        score1=score+1
+        score1=score1+1
         print("Correct")
     else:
         print("Incorrect")
 
-print('Congo, you got:',score1,'points : in JS quiz)')
+print('Congo, you got:',score1,'out of 4 points in the JS quiz :)')
 
 
